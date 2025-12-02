@@ -1,0 +1,6 @@
+node_modules/
+.env
+.vercel
+*.log
+kurs-data.json
+.DS_Store
